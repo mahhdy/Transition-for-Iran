@@ -1,0 +1,142 @@
+%======================================================================
+% فصل ۱۸: ماتریس ریسک‌ها و راهکارها
+%======================================================================
+
+\chapter{ماتریس ریسک‌ها و راهکارها}
+
+\section{مقدمه}
+
+\begin{boxnote}
+این فصل به شناسایی ریسک‌های اصلی فرآیند گذار و ارائه راهکارهای مقابله با آن‌ها می‌پردازد.
+\end{boxnote>
+
+\section{ماتریس ریسک}
+
+\begin{tcolorbox}[colback=iranblue!10,colframe=iranblue,title={ماتریس ارزیابی ریسک}]
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+% محورها
+\draw[->] (0,0) -- (11,0) node[right] {احتمال};
+\draw[->] (0,0) -- (0,11) node[above] {شدت};
+
+% مناطق ریسک
+\fill[green!20] (0,0) rectangle (3.6,3.6);
+\fill[yellow!20] (3.6,0) rectangle (7.3,3.6);
+\fill[red!30] (7.3,0) rectangle (11,3.6);
+\fill[yellow!20] (0,3.6) rectangle (3.6,7.3);
+\fill[orange!30] (3.6,3.6) rectangle (7.3,7.3);
+\fill[darkred!40] (7.3,3.6) rectangle (11,7.3);
+\fill[red!30] (0,7.3) rectangle (3.6,11);
+\fill[darkred!40] (3.6,7.3) rectangle (7.3,11);
+\fill[darkred!50] (7.3,7.3) rectangle (11,11);
+
+% برچسب‌ها
+\node at (1.8,1.8) {کم};
+\node at (5.45,1.8) {متوسط};
+\node at (9.15,1.8) {بالا};
+\node at (1.8,5.45) {متوسط};
+\node at (5.45,5.45) {بالا};
+\node at (9.15,5.45) {بسیار بالا};
+\node at (1.8,9.15) {بالا};
+\node at (5.45,9.15) {بسیار بالا};
+\node at (9.15,9.15) {خطرناک};
+
+% نقاط ریسک
+\fill[darkred] (9,9) circle (0.25) node[above right] {جنگ داخلی};
+\fill[darkred] (8,8) circle (0.25) node[above right] {تجزیه کشور};
+\fill[red] (7,8) circle (0.25) node[above right] {کودتای نظامی};
+\fill[red] (6,7) circle (0.25) node[above right] {مداخله خارجی};
+\fill[orange] (5,5) circle (0.25) node[above right] {بحران اقتصادی};
+\fill[orange] (4,6) circle (0.25) node[above right] {خشونت‌های قومی};
+\fill[yellow] (4,4) circle (0.25) node[above right] {اختلاف احزاب};
+\fill[yellow] (3,4) circle (0.25) node[above right] {بحران مشروعیت};
+\fill[green] (2,3) circle (0.25) node[above right] {کندی گذار};
+\end{tikzpicture}
+\end{center}
+\end{tcolorbox}
+
+\section{جدول ریسک‌ها و راهکارها}
+
+\begin{landscape}
+\begin{table}[H]
+\centering
+\caption{ماتریس ریسک‌ها و راهکارها}
+\label{tab:risk-matrix}
+\begin{tabular}{|p{2.5cm}|p{2cm}|p{2cm}|p{4cm}|p{4cm}|}
+\hline
+\textbf{ریسک} & \textbf{احتمال} & \textbf{شدت} & \textbf{راهکار پیشگیرانه} & \textbf{راهکار واکنشی} \\
+\hline
+جنگ داخلی & کم & بسیار بالا & گفتگوی ملی، عدالت انتقالی & ایجاد مناطق امن، میانجیگری \\
+\hline
+تجزیه کشور & کم & بسیار بالا & وحدت‌بخشی، فدرالیسم & مذاکره، همه‌پرسی محلی \\
+\hline
+کودتای نظامی & متوسط & بالا & مشارکت نظامیان در گذار & تقسیم قدرت، امنیت \\
+\hline
+مداخله خارجی & متوسط & بالا & دیپلماسی فعال & ائتلاف‌سازی، مقاومت \\
+\hline
+بحران اقتصادی & بالا & متوسط & برنامه‌ریزی اقتصادی & کمک‌های بین‌المللی \\
+\hline
+خشونت‌های قومی & متوسط & بالا & شورای اقوام، خودمختاری فرهنگی & مذاکره، پلیس محلی \\
+\hline
+اختلاف احزاب & بالا & متوسط & ائتلاف‌سازی، توافقنامه & میانجیگری، compromise \\
+\hline
+\end{tabular}
+\end{table}
+\end{landscape>
+
+\section{ریسک‌های اولویت‌دار}
+
+\begin{tcolorbox}[colback=red!10,colframe=red,title={ریسک‌های بحرانی}]
+\begin{enumerate}
+\item \textbf{کودتای نظامی:}
+\begin{itemize}
+\item علت: حضور سپاه در قدرت
+\item نشانه: تجمع نیروها، اختلاف با دولت
+\item راهکار: مذاکره با فرماندهان، وعده حضور در قدرت
+\end{itemize}
+
+\item \textbf{خشونت‌های قومی:}
+\begin{itemize}
+\item علت: رقابت بر سر منابع
+\item نشانه: درگیری‌های محلی
+\item راهکار: ایجاد شورای اقوام، خودمختاری
+\end{itemize}
+
+\item \textbf{مداخله خارجی:}
+\begin{itemize}
+\item علت: منافع قدرت‌های بزرگ
+\item نشانه: فشارهای دیپلماتیک
+\item راهکار: دیپلماسی متوازن
+\end{itemize}
+\end{enumerate}
+\end{tcolorbox>
+
+\section{پروتکل‌های واکنش سریع}
+
+\begin{boxsuccess}
+\textbf{پروتکل ۱ - در صورت کودتا:}
+\begin{enumerate}
+\item ایجاد شورای مقاومت
+\item تماس با نیروهای وفادار
+\item درخواست کمک بین‌المللی
+\item مذاکره برای قدرت مشترک
+\end{enumerate}
+\end{boxsuccess}
+
+\begin{boxwarning}
+\textbf{پروتکل ۲ - در صورت تجزیه‌طلبی:}
+\begin{enumerate}
+\item گفتگوی مستقیم با رهبران
+\item پیشنهاد خودمختاری فرهنگی
+\item همه‌پرسی محلی
+\item تقویت اقتصاد مناطق
+\end{enumerate}
+\end{boxwarning>
+
+\section{جمع‌بندی}
+
+\begin{boxinfo}
+مدیریت ریسک نیازمند برنامه‌ریزی دقیق و آمادگی برای سناریوهای مختلف است. انعطاف‌پذیری در رویارویی با چالش‌ها ضروری است.
+\end{boxinfo>
+
+\endinput

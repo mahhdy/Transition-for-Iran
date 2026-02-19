@@ -1,0 +1,282 @@
+%======================================================================
+% تنظیمات سبک و طراحی کتاب مدیریت دوران گذار ایران
+%======================================================================
+
+%-------------------- تنظیمات بسته xepersian --------------------
+\xepersian{
+\defpersiangloss{author}{نویسنده}
+\defpersiangloss{authorname}{نویسنده}
+\defpersiangloss{title}{عنوان}
+\defpersiangloss{date}{تاریخ}
+\defpersiangloss{chapter}{فصل}
+\defpersiangloss{advisor}{استاد راهنما}
+\defpersiangloss{advisorname}{استاد راهنما}
+\defpersiangloss{committee}{هیئت داوران}
+\defpersiangloss{keywords}{واژگان کلیدی}
+}
+
+%-------------------- تنظیمات عنوان فصل --------------------
+\titleformat{\chapter}
+{\thispagestyle{empty}\normalfont\huge\bfseries\color{iranblue}}
+{\thechapter}{1em}{}
+
+\titleformat{name=\chapter,numberless}
+{\thispagestyle{empty}\normalfont\huge\bfseries\color{iranblue}}
+{}{1em}{}
+
+\titlespacing{\chapter}{0pt}{-20pt}{40pt}
+
+%-------------------- تنظیمات عنوان بخش --------------------
+\titleformat{\section}
+{\normalfont\Large\bfseries\color{darkblue}}
+{\thesection}{1em}{}
+
+\titleformat{\subsection}
+{\normalfont\large\bfseries\color{navy}}
+{\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+{\normalfont\normalsize\bfseries\color{teal}}
+{\thesubsubsection}{1em}{}
+
+%-------------------- تنظیمات لیست‌ها --------------------
+\usepackage{enumitem}
+\setlist[enumerate]{itemsep=0mm,parsep=0mm}
+\setlist[itemize]{itemsep=0mm,parsep=0mm}
+\setlist[description]{itemsep=0mm,parsep=0mm}
+
+%-------------------- تنظیمات جعبه‌های رنگی tcolorbox --------------------
+\newtcolorbox{boxwarning}[1][]{
+    colback=yellow!10,
+    colframe=yellow!50!orange,
+    fonttitle=\bfseries\color{black},
+    title={⚠️ هشدار},
+    #1
+}
+
+\newtcolorbox{boxnote}[1][]{
+    colback=lightblue!20,
+    colframe=lightblue!60!blue,
+    fonttitle=\bfseries\color{darkblue},
+    title={📝 نکته},
+    #1
+}
+
+\newtcolorbox{boxinfo}[1][]{
+    colback=green!10,
+    colframe=green!60!darkgreen,
+    fonttitle=\bfseries\color{darkgreen},
+    title={ℹ️ اطلاعات},
+    #1
+}
+
+\newtcolorbox{boxdanger}[1][]{
+    colback=red!10,
+    colframe=red!60!crimson,
+    fonttitle=\bfseries\color{red},
+    title={⚠️ خطر},
+    #1
+}
+
+\newtcolorbox{boxsuccess}[1][]{
+    colback=olive!10,
+    colframe=olive!60!green,
+    fonttitle=\bfseries\color{olive},
+    title={✓ توصیه},
+    #1
+}
+
+\newtcolorbox{boxdefinition}[1][]{
+    colback=purple!10,
+    colframe=purple!60!blue,
+    fonttitle=\bfseries\color{purple},
+    title={📖 تعریف},
+    #1
+}
+
+%-------------------- تنظیمات جدول با tcolorbox --------------------
+\newtcolorbox{tablered}[1][]{
+    colback=red!5,
+    colframe=red,
+    coltitle=red,
+    fonttitle=\bfseries\color{white},
+    title={#1}
+}
+
+\newtcolorbox{tableblue}[1][]{
+    colback=blue!5,
+    colframe=blue,
+    coltitle=blue,
+    fonttitle=\bfseries\color{white},
+    title={#1}
+}
+
+\newtcolorbox{tablegreen}[1][]{
+    colback=green!5,
+    colframe=green,
+    coltitle=green,
+    fonttitle=\bfseries\color{white},
+    title={#1}
+}
+
+%-------------------- تنظیمات محیط theorem --------------------
+\newtheoremstyle{定理}
+{\topsep}{\topsep}{\rmfamily}{0pt}{\scshape\bfseries}{.}{5pt plus 1pt minus 1pt}{}
+\theoremstyle{定理}
+\newtheorem{txtTheorem}{قضیه}[chapter]
+\newtheorem{txtDefinition}[txtTheorem]{تعریف}
+\newtheorem{txtLemma}[txtTheorem]{لم}
+\newtheorem{txtCorollary}[txtTheorem]{نتیجه}
+\newtheorem{txtProof}{اثبات}[txtTheorem]
+
+%-------------------- تنظیمات ارجاع --------------------
+\let\oldref\ref
+\def\ref#1{\oldref{#1}}
+
+%-------------------- تنظیمات فاصله بین خطوط --------------------
+\linespread{1.5}
+
+%-------------------- تنظیمات سرفصل‌ها --------------------
+\usepackage{titlesec}
+\chaptertitlefont{\normalfont\fontsize{16}{20}\selectfont\bfseries\color{iranblue}}
+\sectiontitlefont{\normalfont\fontsize{14}{18}\selectfont\bfseries\color{darkblue}}
+\subsectiontitlefont{\normalfont\fontsize{12}{16}\selectfont\bfseries\color{navy}}
+
+%-------------------- تنظیمات لیست فهرست مطالب --------------------
+\usepackage[titles]{tocbibind}
+
+%-------------------- تنظیمات شماره‌گذاری --------------------
+\counterwithout{chapter}{part}
+\counterwithout{section}{chapter}
+\counterwithout{equation}{chapter}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+
+%-------------------- تنظیمات نمایه --------------------
+\usepackage{makeidx}
+\makeindex
+
+%-------------------- تنظیمات گالری --------------------
+\usepackage{listings}
+\lstset{
+    backgroundcolor=\color{lightgray!20},
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green},
+    stringstyle=\color{red},
+    basicstyle=\ttfamily\small,
+    showstringspaces=false,
+    breaklines=true
+}
+
+%-------------------- تنظیمات ویژه برای صفحات landscape --------------------
+\newenvironment{landscapepage}{
+    \clearpage
+    \thispagestyle{empty}
+    \LARGE
+    \linewidth=\textheight
+    \rotatebox{90}{
+        \minipage{\textheight}
+}{
+    \endminipage
+    \clearpage
+}
+
+%-------------------- تنظیمات کادر برای کد --------------------
+\usepackage[framemethod=TikZ]{mdframed}
+\mdfsetup{
+    roundcorner=5pt,
+    linecolor=iranblue,
+    linewidth=1pt,
+    backgroundcolor=lightgray!10
+}
+
+%-------------------- تنظیمات نقل‌قول --------------------
+\usepackage[framed]{quoting}
+\quotingsetup{vskip=10pt,font=small}
+
+%-------------------- تنظیمات متن کناری --------------------
+\usepackage{marginnote}
+\marginnotesetup{
+    shift=0cm,
+    font=\normalsize\color{darkgray}
+}
+
+%-------------------- تنظیمات footnote --------------------
+\usepackage[perpage]{footmisc}
+\DefineFNsymbols*{asterisyms}[\、血液型]
+{\textasteriskcentered}
+\setfnsymbol{asterisyms}
+
+%-------------------- تنظیمات صفحه عنوان --------------------
+\makeatletter
+\def\@maketitle{
+    \newpage
+    \null
+    \vskip 2em%
+    \begin{center}%
+        {\LARGE\@title \par}%
+        \vskip 1.5em%
+        {\large\@author \par}%
+        \vskip 1em%
+        {\large\@date \par}%
+    \end{center}%
+    \par
+    \vskip 1em
+}
+\makeatother
+
+%-------------------- تنظیمات پاورقی جدول --------------------
+\usepackage{footnote}
+\makesavenoteenv{tabular}
+\makesavenoteenv{table}
+
+%-------------------- تنظیمات محیط verse --------------------
+\usepackage{verse}
+
+%-------------------- تنظیمات نمودارهای گانت --------------------
+\ganttset{
+    canvas/.append style={fill=none},
+    bar/.append style={draw=iranblue,fill=iranblue!30},
+    bar incomplete/.append style={fill=lightgray},
+    milestone/.append style={draw=crimson,fill=crimson},
+    today/.append style={draw=green,thick}
+}
+
+%-------------------- تنظیمات TikZ برای نمودارهای ویژه --------------------
+\tikzstyle{process} = [rectangle, minimum width=3cm, minimum height=1cm, text centered, draw=iranblue, fill=lightblue!20]
+\tikzstyle{decision} = [diamond, minimum width=3cm, minimum height=1cm, text centered, draw=iranred, fill=red!20]
+\tikzstyle{arrow} = [thick,->,>=stealth]
+\tikzstyle{database} = [cylinder, shape aspect=0.7, minimum height=1.5cm, draw, fill=lightgray!30]
+
+%-------------------- تنظیمات pgfplots رنگی --------------------
+\colorlet{color0}{iranblue}
+\colorlet{color1}{irangreen}
+\colorlet{color2}{iranred}
+\colorlet{color3}{purple}
+\colorlet{color4}{orange}
+\colorlet{color5}{teal}
+\colorlet{color6}{maroon}
+\colorlet{color7}{olive}
+
+%-------------------- تنظیمات محیط latin --------------------
+\let\@Latintab\@tabacol
+\def\@tabacol{\if@RTL\@Latintab\fi\@Latintab}
+
+%-------------------- تنظیمات نهایی --------------------
+\AtBeginDocument{
+    \hypersetup{
+        pdfauthor={نویسنده},
+        pdfsubject={مدیریت دوران گذار ایران},
+        pdfkeywords={ایران، گذار دموکراتیک، جمهوری اسلامی، سیاست}
+    }
+}
+
+%-------------------- تنظیمات بسته xcolor --------------------
+\colorlet{alertcolor}{red}
+\colorlet{successcolor}{green}
+\colorlet{infocolor}{blue}
+
+%-------------------- پایان تنظیمات سبک --------------------

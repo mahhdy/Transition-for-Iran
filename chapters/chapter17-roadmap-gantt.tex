@@ -1,0 +1,259 @@
+%======================================================================
+% فصل ۱۷: نقشه راه عملی و نمودار گانت
+%======================================================================
+
+\chapter{نقشه راه عملی و نمودار گانت}
+
+\section{مقدمه}
+
+\begin{boxnote}
+این فصل نقشه راه عملی فازبندی‌شده برای گذار از جمهوری اسلامی به نظام دموکراتیک را ارائه می‌دهد. نمودار گانت برای نمایش بصری زمان‌بندی فعالیت‌ها استفاده می‌شود.
+\end{boxnote}
+
+\section{فازبندی گذار}
+
+\begin{tcolorbox}[colback=iranblue!10,colframe=iranblue,title={فازهای گذار دموکراتیک}]
+\begin{enumerate}
+\item \textbf{فاز صفر (آمادگی):} آماده‌سازی مقدمات
+\item \textbf{فاز اول (انتقال):} تشکیل شورای انتقالی
+\item \textbf{فاز دوم (رفراندوم):} برگزاری همه‌پرسی
+\item \textbf{فاز سوم (قانون اساسی):} تدوین و تصویب قانون اساسی
+\item \textbf{فاز چهارم (انتخاب):} برگزاری elections
+\end{enumerate}
+\end{tcolorbox>
+
+\section{نمودار گانت - کلیات}
+
+\begin{landscape}
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=0.8cm,
+    y unit title=0.7cm,
+    title height=1,
+    bar height=0.7,
+    group height=0.7,
+    milestone height=0.7,
+    title label font=\bfseries\small,
+    bar/.append style={fill=iranblue, draw=iranblue},
+    group/.append style={fill=irangreen, draw=irangreen},
+    milestone/.append style={fill=iranred, draw=iranred}
+]{1}{24}
+
+\gantttitle{ماه}{24} \\
+\gantttitle{۱}{1}
+\gantttitle{۲}{1}
+\gantttitle{۳}{1}
+\gantttitle{۴}{1}
+\gantttitle{۵}{1}
+\gantttitle{۶}{1}
+\gantttitle{۷}{1}
+\gantttitle{۸}{1}
+\gantttitle{۹}{1}
+\gantttitle{۱۰}{1}
+\gantttitle{۱۱}{1}
+\gantttitle{۱۲}{1}
+\gantttitle{۱۳}{1}
+\gantttitle{۱۴}{1}
+\gantttitle{۱۵}{1}
+\gantttitle{۱۶}{1}
+\gantttitle{۱۷}{1}
+\gantttitle{۱۸}{1}
+\gantttitle{۱۹}{1}
+\gantttitle{۲۰}{1}
+\gantttitle{۲۱}{1}
+\gantttitle{۲۲}{1}
+\gantttitle{۲۳}{1}
+\gantttitle{۲۴}{1} \\
+
+\ganttgroup{فاز صفر - آمادگی}{1}{3} \\
+\ganttbar[inline]{تشکیل شورای موقت}{1}{2} \\
+\ganttbar[inline]{برنامه‌ریزی عملیاتی}{1}{3} \\
+\ganttbar[inline]{هماهنگی بین‌المللی}{2}{3} \\
+
+\ganttgroup{فاز اول - انتقال}{4}{8} \\
+\ganttbar[inline]{تشکیل شورای انتقالی}{4}{5} \\
+\ganttbar[inline]{انتقال قدرت}{5}{6} \\
+\ganttbar[inline]{ایجاد امنیت}{4}{8} \\
+\ganttbar[inline]{آزادی زندانیان}{5}{6} \\
+\ganttbar[inline]{مذاکره با گروه‌ها}{6}{8} \\
+\ganttmilestone{پایان فاز انتقال}{8} \\
+
+\ganttgroup{فاز دوم - رفراندوم}{9}{11} \\
+\ganttbar[inline]{تدوین پیش‌نویس قانون اساسی}{9}{10} \\
+\ganttbar[inline]{اصلاحات و بحث}{10}{10} \\
+\ganttbar[inline]{برگزاری رفراندوم}{11}{11} \\
+\ganttmilestone{تصویب رفراندوم}{11} \\
+
+\ganttgroup{فاز سوم - قانون اساسی}{12}{18} \\
+\ganttbar[inline]{تشکیل مجلس مؤسسان}{12}{13} \\
+\ganttbar[inline]{بررسی detail قانون اساسی}{13}{16} \\
+\ganttbar[inline]{تصویب نهایی}{17}{18} \\
+\ganttmilestone{تصویب قانون اساسی}{18} \\
+
+\ganttgroup{فاز چهارم - انتخاب}{19}{24} \\
+\ganttbar[inline]{ثبت نام کاندیداها}{19}{20} \\
+\ganttbar[inline]{تبلیغات election}{20}{22} \\
+\ganttbar[inline]{برگزاری election}{22}{22} \\
+\ganttbar[inline]{شمارش آرا و اعلام نتایج}{22}{23} \\
+\ganttbar[inline]{تشکیل دولت جدید}{23}{24} \\
+\ganttmilestone{نخستین election رسمی}{24}
+
+\end{ganttchart}
+\end{landscape}
+
+\section{جدول جزئیات فعالیت‌ها}
+
+\begin{table}[H]
+\centering
+\caption{جدول جزئیات فعالیت‌های فازبندی‌شده}
+\label{tab:activities-detail}
+\begin{tabular}{|c|p{4cm}|p{3cm}|c|c|}
+\hline
+\textbf{فاز} & \textbf{فعالیت} & \textbf{مسئول} & \textbf{مدت} & \textbf{اولویت} \\
+\hline
+۰ & تشکیل شورای موقت & نخبگان & ۲ ماه & بالا \\
+\hline
+۰ & برنامه‌ریزی عملیاتی & تیم اجرایی & ۳ ماه & بالا \\
+\hline
+۱ & تشکیل شورای انتقالی & شورای موقت & ۲ ماه & بحرانی \\
+\hline
+۱ & انتقال قدرت & شورای انتقالی & ۱ ماه & بحرانی \\
+\hline
+۱ & ایجاد امنیت & نیروهای مسلح & ۴ ماه & بحرانی \\
+\hline
+۲ & تدوین قانون اساسی & کمیسیون ویژه & ۲ ماه & بالا \\
+\hline
+۳ & مجلس مؤسسان & شورای انتقالی & ۶ ماه & بالا \\
+\hline
+۴ & برگزاری election & هیئت اجرایی & ۳ ماه & بحرانی \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{نمودار گانت - فاز اول}
+
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=1.5cm,
+    y unit title=0.8cm,
+    title height=1,
+    bar height=0.6
+]{1}{8}
+
+\gantttitle{هفته}{8} \\
+\gantttitle{۱}{1}
+\gantttitle{۲}{1}
+\gantttitle{۳}{1}
+\gantttitle{۴}{1}
+\gantttitle{۵}{1}
+\gantttitle{۶}{1}
+\gantttitle{۷}{1}
+\gantttitle{۸}{1} \\
+
+\ganttbar{تشکیل شورای انتقالی}{1}{2} \\
+\ganttbar{انتقال قدرت}{2}{3} \\
+\ganttbar{ایجاد امنیت}{1}{4} \\
+\ganttbar{آزادی زندانیان}{3}{4} \\
+\ganttbar{مذاکره با گروه‌ها}{4}{6} \\
+\ganttbar{تدوین قانون اساسی}{5}{7} \\
+\ganttbar{آماده‌سازی رفراندوم}{6}{8} \\
+\ganttmilestone{پایان فاز اول}{8}
+
+\end{ganttchart}
+
+\section{نمودار گانت - فاز دوم و سوم}
+
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=1cm,
+    y unit title=0.8cm,
+    title height=1,
+    bar height=0.6,
+    bar/.append style={fill=irangreen}
+]{9}{20}
+
+\gantttitle{ماه}{12} \\
+\gantttitle{۹}{1}
+\gantttitle{۱۰}{1}
+\gantttitle{۱۱}{1}
+\gantttitle{۱۲}{1}
+\gantttitle{۱۳}{1}
+\gantttitle{۱۴}{1}
+\gantttitle{۱۵}{1}
+\gantttitle{۱۶}{1}
+\gantttitle{۱۷}{1}
+\gantttitle{۱۸}{1}
+\gantttitle{۱۹}{1}
+\gantttitle{۲۰}{1} \\
+
+\ganttbar{برگزاری رفراندوم}{9}{9} \\
+\ganttbar{تشکیل مجلس مؤسسان}{10}{11} \\
+\ganttbar{بررسی قانون اساسی}{11}{15} \\
+\ganttbar{تصویب نهایی}{16}{17} \\
+\ganttbar{ثبت نام کاندیداها}{17}{18} \\
+\ganttbar{تبلیغات}{18}{19} \\
+\ganttbar{انتخاب رئیس‌جمهور}{19}{19} \\
+\ganttbar{تشکیل دولت}{19}{20} \\
+\ganttmilestone{پایان گذار}{20}
+
+\end{ganttchart}
+
+\section{جدول.milestoneها}
+
+\begin{tcolorbox}[colback=gold!20,colframe=gold,title={نقاط عطف (Milestones)}]
+\begin{center}
+\begin{tabular}{|c|c|p{8cm}|}
+\hline
+\textbf{شماره} & \textbf{زمان} & \textbf{شرح} \\
+\hline
+۱ & ماه ۲ & تشکیل شورای موقت \\
+\hline
+۲ & ماه ۵ & تشکیل شورای انتقالی \\
+\hline
+۳ & ماه ۸ & پایان فاز انتقال \\
+\hline
+۴ & ماه ۱۱ & برگزاری رفراندوم \\
+\hline
+۵ & ماه ۱۸ & تصویب قانون اساسی \\
+\hline
+۶ & ماه ۲۲ & برگزاری election \\
+\hline
+۷ & ماه ۲۴ & تشکیل دولت جدید \\
+\hline
+\end{tabular}
+\end{center}
+\end{tcolorbox>
+
+\section{عوامل زمانی کلیدی}
+
+\begin{boxinfo}
+\textbf{برآورد کلی زمان گذار:}
+\begin{itemize}
+\item \textbf{حداقل:} ۱۸ ماه (سناریوی خوش‌بینانه)
+\item \textbf{متوسط:} ۲۴ ماه (سناریوی محتمل)
+\item \textbf{حداکثر:} ۳۶ ماه (سناریوی بدبینانه)
+\end{itemize}
+\end{boxinfo>
+
+\section{ریسک‌های زمانی}
+
+\begin{boxwarning}
+\textbf{ریسک‌های اصلی تأثیرگذار بر زمان‌بندی:}
+\begin{enumerate}
+\item \textbf{اختلاف بر سر قانون اساسی:} +۳ تا ۶ ماه
+\item \textbf{خشونت و ناامنی:} +۶ تا ۱۲ ماه
+\item \textbf{مداخله خارجی:} +۶ ماه
+\item \textbf{اختلاف بین گروه‌ها:} +۳ تا ۶ ماه
+\end{enumerate}
+\end{boxwarning>
+
+\section{جمع‌بندی}
+
+\begin{boxsuccess}
+نقشه راه ارائه شده چارچوب زمانی مشخصی برای گذار فراهم می‌کند. انعطاف‌پذیری در برنامه برای مواجهه با ریسک‌ها ضروری است.
+\end{boxsuccess>
+
+\endinput

@@ -1,0 +1,128 @@
+%======================================================================
+% کتاب: مدیریت دوران گذار ایران
+% از جمهوری اسلامی به نظام دموکراتیک نوین
+%======================================================================
+
+%-------------------- پیش‌نمایش (Draft Mode) --------------------
+%\documentclass[12pt,a4paper,twoside,openany,draft]{book}
+\documentclass[12pt,a4paper,twoside,openany]{book}
+
+%-------------------- پکیج‌های اصلی --------------------
+\input{packages}
+
+%-------------------- تنظیمات سبک --------------------
+\input{style}
+
+%-------------------- دستورات سفارشی --------------------
+\input{commands}
+
+%-------------------- داده‌های نمودارها --------------------
+\input{plotdata}
+
+\begin{document}
+
+%-------------------- صفحه عنوان --------------------
+\input{titlepage}
+
+%-------------------- مقدمات --------------------
+\frontmatter
+\tableofcontents
+\listoffigures
+\listoftables
+
+%-------------------- فصل‌های اصلی --------------------
+\mainmatter
+
+% فصل ۱: مقدمه و چارچوب کلی
+\include{chapters/chapter01-introduction}
+
+% فصل ۲: نظریه‌های گذار دموکراتیک
+\include{chapters/chapter02-transition-theories}
+
+% فصل ۳: عدالت انتقالی
+\include{chapters/chapter03-transitional-justice}
+
+% فصل ۴: اسپانیا
+\include{chapters/chapter04-spain}
+
+% فصل ۵: لهستان
+\include{chapters/chapter05-poland}
+
+% فصل ۶: آفریقای جنوبی
+\include{chapters/chapter06-south-africa}
+
+% فصل ۷: تونس
+\include{chapters/chapter07-tunisia}
+
+% فصل ۸: Iraq، لیبی، مصر
+\include{chapters/chapter08-iraq-libya-egypt}
+
+% فصل ۹: پنج کشور دیگر
+\include{chapters/chapter09-other-countries}
+
+% فصل ۱۰: جداول مقایسه‌ای
+\include{chapters/chapter10-comparative-tables}
+
+% فصل ۱۱: سپاه پاسداران
+\include{chapters/chapter11-revolutionary-guard}
+
+% فصل ۱۲: قومیت‌ها
+\include{chapters/chapter12-ethnicities}
+
+% فصل ۱۳: اقتصاد نفتی
+\include{chapters/chapter13-oil-economy}
+
+% فصل ۱۴: ژئوپلیتیک
+\include{chapters/chapter14-geopolitics}
+
+% فصل ۱۵: برنامه هسته‌ای
+\include{chapters/chapter15-nuclear-program}
+
+% فصل ۱۶: دیاسپورا
+\include{chapters/chapter16-diaspora}
+
+% فصل ۱۷: نقشه راه و نمودار گانت
+\include{chapters/chapter17-roadmap-gantt}
+
+% فصل ۱۸: ماتریس ریسک
+\include{chapters/chapter18-risk-matrix}
+
+% فصل ۱۹: KPI و عوامل موفقیت
+\include{chapters/chapter19-kpi-success-factors}
+
+% فصل ۲۰: مدل حکمرانی
+\include{chapters/chapter20-governance-model}
+
+% فصل ۲۱: مدیریت تعارضات
+\include{chapters/chapter21-conflict-management}
+
+% فصل ۲۲: احزاب ایران - چارچوب تحلیلی
+\include{chapters/chapter22-parties-framework}
+
+% فصل ۲۳: احزاب کشوری-ملی
+\include{chapters/chapter23-national-parties}
+
+% فصل ۲۴: احزاب قومی-قبیله‌ای
+\include{chapters/chapter24-ethnic-tribal-parties}
+
+% فصل ۲۵: جبهه‌ها و گروه‌ها
+\include{chapters/chapter25-fronts-groups}
+
+% فصل ۲۶: احزاب در تبعید
+\include{chapters/chapter26-exiled-parties}
+
+% فصل ۲۷: تحلیل تطبیقی
+\include{chapters/chapter27-comparative-analysis}
+
+%-------------------- ضمائم --------------------
+\appendix
+\include{appendices/appendixA}
+\include{appendices/appendixB}
+
+%-------------------- مراجع --------------------
+\backmatter
+\nocite{*}
+\bibliographystyle{plain-fa}
+\bibliography{bibliography}
+
+\end{document}

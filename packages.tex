@@ -1,0 +1,137 @@
+%======================================================================
+% پکیج‌های مورد نیاز برای کتاب مدیریت دوران گذار ایران
+%======================================================================
+
+%-------------------- زبان و فونت --------------------
+\usepackage{fontspec}
+\usepackage{xepersian}
+\settextfont[Scale=1.1]{XB Zar}
+\setlatintextfont[Scale=1]{Times New Roman}
+\setdigitfont[Scale=1]{XB Zar}
+
+%-------------------- بسته‌های پایه --------------------
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{geometry}
+\geometry{left=25mm,right=25mm,top=30mm,bottom=30mm,headheight=15pt}
+
+%-------------------- بسته‌های رنگی و زیبایی --------------------
+\usepackage{xcolor}
+\usepackage[many]{tcolorbox}
+\usepackage{pgf}
+\usepackage{pgffor}
+
+%-------------------- بسته‌های نموداری --------------------
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+\usepackage{pgfgantt}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, positioning, fit, backgrounds, 
+                mindmap, trees, calc, decorations.pathreplacing, patterns,
+                intersections, spy}
+
+%-------------------- بسته‌های جدولی --------------------
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{colortbl}
+\usepackage{rotating}
+\usepackage{array}
+
+%-------------------- بسته‌های مرجع --------------------
+\usepackage[nottoc]{tocbibind}
+\usepackage{cite}
+\usepackage{varioref}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=cyan,
+    pdftitle={مدیریت دوران گذار ایران},
+    pdfauthor={نویسنده},
+    pdfkeywords={ایران، گذار دموکراتیک، جمهوری اسلامی}
+}
+
+%-------------------- بسته‌های صفحه --------------------
+\usepackage{fancyhdr}
+\usepackage{emptypage}
+\usepackage{afterpage}
+
+%-------------------- بسته‌های متنی --------------------
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{薄暮}
+\usepackage{xstring}
+
+%-------------------- بسته‌های ویژه --------------------
+\usepackage{etoolbox}
+\usepackage{iftex}
+\usepackage{iftex}
+\ifXeTeX\relax\else\fi
+
+%-------------------- تنظیمات bidi --------------------
+\XeTeXinputencoding "utf-8"
+\XeTeXoutputencoding "utf-8"
+
+%-------------------- تعریف رنگ‌های سازمانی --------------------
+\definecolor{iranblue}{RGB}{0,62,110}
+\definecolor{irangreen}{RGB}{0,128,0}
+\definecolor{iranyellow}{RGB}{255,215,0}
+#definecolor{iranred}{RGB}{220,20,60}
+\definecolor{darkblue}{RGB}{0,0,139}
+\definecolor{lightblue}{RGB}{173,216,230}
+\definecolor{gold}{RGB}{255,193,7}
+\definecolor{silver}{RGB}{192,192,192}
+\definecolor{darkgray}{RGB}{64,64,64}
+\definecolor{lightgray}{RGB}{211,211,211}
+\definecolor{crimson}{RGB}{220,20,60}
+\definecolor{navy}{RGB}{0,0,128}
+\definecolor{teal}{RGB}{0,128,128}
+\definecolor{olive}{RGB}{128,128,0}
+\definecolor{purple}{RGB}{128,0,128}
+\definecolor{maroon}{RGB}{128,0,0}
+
+%-------------------- تنظیمات pgfplots --------------------
+\pgfplotsset{
+    width=12cm,
+    height=8cm,
+    compat=newest,
+    every axis/.append style={
+        font=\latintextfont,
+        tick label style={font=\latintextfont},
+        every node near coord/.append style={font=\latintextfont,anchor=center}
+    }
+}
+
+%-------------------- تنظیمات tikz --------------------
+\tikzset{
+    >=stealth,
+    mindmap node/.style={rectangle,rounded corners,draw,fill=white,minimum width=2cm,minimum height=1cm},
+    concept/.style={circle,draw,fill=lightblue,minimum size=1.5cm},
+    main concept/.style={circle,draw,fill=iranblue,minimum size=2cm,text=white,font=\bfseries},
+    arrow/.style={thick,->,>=stealth},
+    level 1 concept/.append style={sibling angle=60},
+    level 2 concept/.append style={sibling angle=45},
+    level 3 concept/.append style={sibling angle=30}
+}
+
+%-------------------- تنظیمات fancyhdr --------------------
+\fancyhf{}
+\fancyhead[RO]{\leftmark}
+\fancyhead[LE]{\rightmark}
+\fancyfoot[RO]{\thepage}
+\fancyfoot[LE]{\thepage}
+\fancyfoot[CO,CE]{}
+\pagestyle{fancy}
+
+%-------------------- تنظیمات paragraph --------------------
+\parindent=1cm
+\baselineskip=1.5
+
+%-------------------- تنظیمات hyperref فارسی --------------------
+\PersianFootnotefootnotes

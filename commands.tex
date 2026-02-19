@@ -1,0 +1,168 @@
+%======================================================================
+% دستورات سفارشی برای کتاب مدیریت دوران گذار ایران
+%======================================================================
+
+%-------------------- دستورات عمومی --------------------
+\newcommand{\HR}{\rule{\linewidth}{0.5mm}}
+\newcommand{\HRn}{\par\noindent\HR\par}
+
+%-------------------- دستورات تاکیدی --------------------
+\newcommand{\Emphasis}[1]{\textbf{\color{iranblue}#1}}
+\definecolor{empcolor}{RGB}{0,62,110}
+
+%-------------------- دستورات ارجاعی --------------------
+\newcommand{\fref}[1]{شکل \ref{#1}}
+\newcommand{\tref}[1]{جدول \ref{#1}}
+\newcommand{\eref}[1]{معادله \ref{#1}}
+\newcommand{\cref}[1]{فصل \ref{#1}}
+
+%-------------------- دستورات نموداری --------------------
+\newcommand{\beginmindmap}{\begin{center}\begin{tikzpicture}[mindmap, grow cyclic, concept color=iranblue, text=white]}
+\newcommand{\endmindmap}{\end{tikzpicture}\end{center}}
+
+%-------------------- دستورات جدولی --------------------
+\newcommand{\mytable}[4]{%
+\begin{table}[H]
+\centering
+\caption{#3}
+\label{#4}
+#1
+\end{table}
+}
+
+%-------------------- دستور ایجاد بخش جدید --------------------
+\newcommand{\sectionstar}[1]{\section*{#1}\addcontentsline{toc}{section}{#1}}
+
+%-------------------- دستور برای نمودار گانت --------------------
+\newcommand{\ganttchart}[1]{%
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=0.5cm,
+    y unit title=0.7cm,
+    title height=1,
+    bar height=0.6,
+    group height=0.6,
+    milestone height=0.6,
+    ]{#1}
+}
+
+%-------------------- دستور برای کادر ویژه --------------------
+\newcounter{boxcount}
+\newcommand{\mybox}[2]{%
+\refstepcounter{boxcount}%
+\begin{tcolorbox}[colback=#1!10, colframe=#1, title=#2]
+\theboxcount. 
+}
+
+%-------------------- دستور صفحه افقی --------------------
+\newcommand{\landscapechapter}[1]{%
+\clearpage
+\thispagestyle{empty}
+\begin{landscape}
+\chapter{#1}
+\end{landscape}
+\clearpage
+}
+
+%-------------------- دستور شاخص --------------------
+\newcommand{\indexentry}[2]{\textbf{#1} (#2)}
+
+%-------------------- دستور ارجاع به منبع --------------------
+\newcommand{\citepersian}[1]{\footnote{#1}}
+
+%-------------------- دستور ایجاد نمودار راداری --------------------
+\newcommand{\radarchart}[1]{%
+\begin{tikzpicture}
+\begin{axis}[
+    radar,
+    xlabel={},
+    ylabel={},
+    angular axis label distance=2em,
+    legend cell align=right,
+    legend pos=outer north east,
+    width=10cm,
+    height=10cm,
+    #1
+]
+\end{axis}
+\end{tikzpicture}
+}
+
+%-------------------- دستور ایجاد نمودار میله‌ای افقی --------------------
+\newcommand{\horizontalbar}[1]{%
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=12cm,
+    height=8cm,
+    xlabel={},
+    symbolic y coords={},
+    ytick=data,
+    axis lines*=left,
+    #1
+]
+\end{axis}
+\end{tikzpicture}
+}
+
+%-------------------- دستور نمودار دایره‌ای --------------------
+\newcommand{\piechart}[1]{%
+\begin{tikzpicture}
+\pie[text=inside, style=drop shadow, #1]{}
+\end{tikzpicture}
+}
+
+%-------------------- دستور ماتریس ریسک --------------------
+\newcommand{\riskmatrix}[1]{%
+\begin{tikzpicture}[scale=0.9]
+#1
+\end{tikzpicture}
+}
+
+%-------------------- دستور کادر تعریف --------------------
+\newsavebox\definitionbox
+\newenvironment{defbox}%
+{\begin{lrbox}{\definitionbox}\begin{minipage}{0.95\textwidth}\textbf{تعریف: }}
+{\end{minipage}\end{lrbox}\nopagebreak%
+\begin{tcolorbox}[colback=purple!10,colframe=purple,arc=5pt,title={📖}]
+\usebox\definitionbox
+\end{tcolorbox}}
+
+%-------------------- دستور کادر مثال --------------------
+\newsavebox\examplebox
+\newenvironment{exbox}%
+{\begin{lrbox}{\examplebox}\begin{minipage}{0.95\textwidth}\textbf{مثال: }}
+{\end{minipage}\end{lrbox}\nopagebreak%
+\begin{tcolorbox}[colback=green!10,colframe=green,arc=5pt,title={✓}]
+\usebox\examplebox
+\end{tcolorbox}}
+
+%-------------------- دستور کادر هشدار --------------------
+\newsavebox\alertbox
+\newenvironment{alertbox}%
+{\begin{lrbox}{\alertbox}\begin{minipage}{0.95\textwidth}\textbf{⚠️ هشدار: }}
+{\end{minipage}\end{lrbox}\nopagebreak%
+\begin{tcolorbox}[colback=red!10,colframe=red,arc=5pt,title={⚠️}]
+\usebox\alertbox
+\end{tcolorbox}}
+
+%-------------------- دستور برای پاورقی فارسی --------------------
+\newcommand{\fn}[1]{\footnote{#1}}
+
+%-------------------- دستور متن برجسته --------------------
+\newcommand{\highlight}[1]{\colorbox{yellow!50}{#1}}
+
+%-------------------- دستور متن سبز (موفقیت) --------------------
+\newcommand{\success}[1]{\colorbox{green!20}{#1}}
+
+%-------------------- دستور متن قرمز (خطر) --------------------
+\newcommand{\danger}[1]{\colorbox{red!20}{#1}}
+
+%-------------------- دستور صفحه جدید با عنوان --------------------
+\makeatletter
+\newcommand{\clearemptydoublepage}{\clearpage\if@twoside\ifodd\c@page\else%
+\hbox{}\thispagestyle{empty}\clearpage\fi\fi}
+\makeatother
+
+%-------------------- پایان دستورات سفارشی --------------------
